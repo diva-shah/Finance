@@ -1,0 +1,34 @@
+Index: Keep checking if shares are bought. If so, add rows with information of Symbol, Name, Amount of Shares bought, Price of Each share, Total.
+Table of things you want: Symbol name, shares bought, id, username (use the "different" table)
+Go about solving this:
+    use the given functions to keep updating the page based on the tables.
+    If an item is bought, update index to add a row that has all the information about the shares you bought
+    if you sold an item, decrease the shares amount and update the webpage
+
+
+Buy: Keep track of who bought what, how many shares bought, and which company's shares were bought
+Table: Stock, Shares, id, username (make a different table that has unique companies and the corresponding shares to it. Also needs: id and username)
+Go about solving this:
+    Check all the ifs (if the symbol is invalid or the symbol is given)
+    decrease the amount of money u have
+    Keep track of who bought what and update the buy table and when
+    make a time column (dataype = datatime) to make history easier
+    redirect to "/"
+
+
+Quote: Not much to it, self-explanotory
+
+History: Make a Joint table of the Sell and Buy functions. Keep updating this table every time a share is bought/sold.
+Table: Stocks bought/sold, shares bought/sold, date bought/sold, price of each share bought/sold
+Go about solving this:
+    Just display out all the information from the table onto the webpage
+
+
+Sell: Keep Track of all the shares sold
+Go about solving this:
+    Get information of how many shares of each company u have.
+    See if amount sold is larger than the amount of shares u have
+    make a table that has the information of how many shares you sold (make sure it is specifying for that particular user)
+    the table must have time (dataype = datetime) to make history easier
+    
+    
