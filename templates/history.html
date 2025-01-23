@@ -1,0 +1,20 @@
+{% extends "layout.html" %}
+
+{% block main %}
+    <table style = "width:100%" class = "table table-striped">
+        <tr>
+            <th>Symbol</th>
+            <th>Shares</th>
+            <th>Price</th>
+            <th>Transacted</th>
+        </tr>
+        {% for x in range(info | length)%}
+            <tr>
+                <td>{{ info[x]['symbol'] }}</td>
+                <td>{{ info[x]['shares'] }}</td>
+                <td>{{ info[x]['price'] | usd}}</td>
+                <td>{{ info[x]['time'] }}</td>
+            </tr>
+        {% endfor %}
+    </table>
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends "layout.html" %}
+
+{% block main %}
+    <table style = "width:100%" class = "table table-striped">
+        <tr>
+            <th>Symbol</th>
+            <th>Name</th>
+            <th>Shares</th>
+            <th>Price</th>
+            <th>Current Price</th>
+            <th>TOTAL</th>
+        </tr>
+        {% for x in range(dup | length)%}
+            <tr>
+                <td>{{ dup[x]['stocks'] }}</td>
+                <td>{{ dup[x]['company'] }}</td>
+                <td>{{ dup[x]['shares'] }}</td>
+                <td>{{ dup[x]['price'] | usd}}</td>
+                <td>{{ current_price[x] | usd}}</td>
+                <td>{{ (dup[x]['shares'] * dup[x]['price']) | usd}}</td>
+            </tr>
+        {% endfor %}
+        <tr>
+            <td>CASH</td>
+            <td> </td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td>{{ TOTAL | usd }}</td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td><strong>{{ cash | usd }}</strong></td>
+        </tr>
+    </table>
+
+{% endblock %}

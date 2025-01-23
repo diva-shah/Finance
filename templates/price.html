@@ -1,0 +1,7 @@
+{% extends "layout.html" %}
+
+{% block main %}
+    <h3 action = "/quote" method = "GET">
+        The price of one share from {{name}} is {{ price.price| usd}}
+    </h3>
+{% endblock %}

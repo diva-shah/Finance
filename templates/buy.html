@@ -1,0 +1,15 @@
+{% extends "layout.html" %}
+
+{% block main %}
+    <form action = "/buy" method = "POST">
+        <div class = "form-group">
+            <input name = "symbol" placeholder = "Symbol" autocomplete = "off" autofocus type = "text">
+        </div>
+        <div class = "form-group">
+            <input name = "shares" placeholder = "Shares" autocomplete = "off" autofocus type = "number">
+        </div>
+        <div class = "form-group">
+            <button type = "submit">Buy</button>
+        </div>
+    </form>
+{% endblock %}
