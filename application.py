@@ -1,6 +1,4 @@
 import os
-#received help from a friend on Discord (Zi)
-#learned how to insert columns at https://www.w3schools.com/sql/sql_alter.asp
 
 from cs50 import SQL
 from flask import Flask, flash, redirect, render_template, request, session
@@ -14,7 +12,6 @@ from helpers import apology, login_required, lookup, usd
 db = SQL("sqlite:///finance.db")
 
 # API_KEY
-# export API_KEY=pk_3142b8f25f584f958e90790311d4dc28
 # export FLASK_APP=application
 # export FLASK_ENV=developement
 # Configure application
@@ -25,7 +22,6 @@ information = []
 dup = []
 shares2 = []
 
-# Discussed with Zi. A friend on discord
 # Ensure templates are auto-reloaded
 app.config["TEMPLATES_AUTO_RELOAD"] = True
 
